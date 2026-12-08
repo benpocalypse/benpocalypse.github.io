@@ -5,6 +5,13 @@
     <link>https://bengineeri.ng/News.html</link>
     <description>Latest News posts</description>
     <item>
+      <title>Slowing Down</title>
+      <link>https://bengineeri.ng/News/Employed.html</link>
+      <guid>https://bengineeri.ng/News/Employed.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>So, I&#39;ve found a new job finally.</description>
+    </item>
+    <item>
       <title>Move Fast and (maybe?) Break Things</title>
       <link>https://bengineeri.ng/News/MoveFast.html</link>
       <guid>https://bengineeri.ng/News/MoveFast.html</guid>
