@@ -1,5 +1,7 @@
-## 
+##
+<p align="center"> 
 ![Bengineering Logo](./images/bengineering_logo.png)
+</p>
 
 ## Hello there, friend 🤖
 Welcome to my cozy corner of the internet. This is hopefully a place where useful things will be done, and documented. Failing that, at least it'll be a place that is fun.
@@ -12,7 +14,9 @@ Over the years, as I've worked with software both as an end user and as a develo
 ## Dogfooding my Projects 🐶
 In fact, this very website is the result of one of my projects. I haven't made a website in a very, very long time, and when I looked into the latest ways to make one I was somewhat overwhelmed. The state of software moves pretty quickly, and it appears especially so with web technologies. So I decided to keep things simple, and write a static website generator of my own.
 
+<p align="center"> 
 ![Markerator Logo](./images/markerator_logo_tiny.png)
+</p>
 
 This website is really just a collection of [Markdown](https://en.wikipedia.org/wiki/Markdown) files that I input into my generator, and poof, out the other end comes a website. Obviously it's a bit more complicated than that, but it's just one example of a project I've done. If that sounds even mildly interesting, feel free to check it out on my Projects page.
 
