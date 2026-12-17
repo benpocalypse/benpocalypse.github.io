@@ -1,4 +1,3 @@
-##
 <p align="center"> 
 ![Bengineering Logo](./images/bengineering_logo.png)
 </p>
